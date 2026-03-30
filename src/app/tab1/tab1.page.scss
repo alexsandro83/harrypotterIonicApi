@@ -1,0 +1,91 @@
+/* Fundo da página levemente cinza para destacar a sombra branca do card */
+ion-content {
+    --background: #f4f5f8;
+  }
+  
+  /* 📱 CONFIGURAÇÃO PADRÃO (Celular) */
+  ion-card {
+    margin: 20px;
+    border-radius: 20px;
+    background: #ffffff;
+    overflow: hidden;
+    
+    /* --- A MÁGICA DA SOMBRA ESCURA --- */
+    /* Aplicada ao CARD inteiro agora */
+    box-shadow: 0 10px 30px 5px rgba(0, 0, 0, 0.4); 
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  
+    /* Efeito Interativo: O card "flutua" ao passar o mouse */
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px 8px rgba(0, 0, 0, 0.5);
+    }
+  
+    img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+    }
+  
+    ion-card-title {
+      font-size: 1.6rem; // Aumentado conforme seu pedido anterior
+      font-weight: bold;
+    }
+  
+    ion-card-content {
+      p { 
+        font-size: 1.1rem; 
+        margin-bottom: 8px;
+      }
+      .ion-text-justify { 
+        font-size: 1.2rem; 
+        line-height: 1.5; 
+      }
+    }
+  }
+  
+  /* 🖥️ AJUSTE PARA COMPUTADOR (Telas maiores que 768px) */
+  @media (min-width: 768px) {
+    
+    ion-title {
+      font-size: 2rem !important;
+      padding: 20px 0;
+    }
+  
+    ion-card {
+      max-width: 800px; 
+      margin: 40px auto; // Mais espaço entre os cards no PC
+      
+      img {
+        height: 500px; 
+      }
+  
+      ion-card-header {
+        padding: 30px;
+        
+        ion-card-subtitle {
+          font-size: 1.3rem; 
+        }
+        
+        ion-card-title {
+          font-size: 2.8rem !important; // Título bem grande para PC
+        }
+      }
+  
+      ion-card-content {
+        padding: 30px;
+  
+        p {
+          font-size: 1.4rem; 
+          margin-bottom: 15px;
+        }
+  
+        .ion-text-justify {
+          font-size: 1.6rem; // Fonte de leitura no PC
+          line-height: 1.8;
+          margin-top: 25px;
+        }
+      }
+    }
+  }
