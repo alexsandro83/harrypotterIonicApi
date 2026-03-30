@@ -1,0 +1,7 @@
+{
+  "name": "harrypotter",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
